@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "developer-context": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/DeveloperContextMCP/dist/index.js"
+      ],
+      "env": {
+        "PROJECT_ROOT": "${workspaceFolder}"
+      }
+    }
+  }
+}
