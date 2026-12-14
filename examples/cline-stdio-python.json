@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "universal-developer-mcp-python": {
+      "command": "E:\\WWW\\DeveloperContextMCP\\.venv\\Scripts\\python.exe",
+      "args": ["E:\\WWW\\DeveloperContextMCP\\python\\server.py"],
+      "env": {
+        "PROJECT_ROOT": "E:\\WWW\\DeveloperContextMCP",
+        "UDMCP_DB": "C:\\Users\\YOUR_USER\\.universal-dev-mcp\\memory.sqlite"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

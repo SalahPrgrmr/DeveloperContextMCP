@@ -9,3 +9,4 @@ __pycache__/
 !.env.example
 data/*.sqlite
 data/*.db
+.me/
